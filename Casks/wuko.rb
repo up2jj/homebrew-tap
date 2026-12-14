@@ -6,25 +6,25 @@ cask "wuko" do
     end
   end
 
-  version "0.22.0"
+  version "0.23.0"
 
   on_macos do
     on_arm do
-      sha256 "619a14b0f530d9fa836ffacb95c939d9d953b21697ffee66c148805fee367a2d"
+      sha256 "37d95c5475015d21a3a4648a237d58a710fbb309b56408b9a81be1f55de2597b"
       url "https://github.com/up2jj/wuko/releases/download/v#{version}/wuko_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "c7a742ded76199cd9c67146fd5a2a39d0c9721a258460ce183ab90f9f7e41e89"
+      sha256 "2a16456151a54b933a9c76657509887a0edf8a917fac88d738a008b2beb95c83"
       url "https://github.com/up2jj/wuko/releases/download/v#{version}/wuko_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "74f742bedb57a20fa67c47425a583296cfde38ac86240a774cee84adbf36fb2d"
+      sha256 "1a6eef3b9ac6511e16da7321886197a513a3193476f61c7c38c80dd2cc65df43"
       url "https://github.com/up2jj/wuko/releases/download/v#{version}/wuko_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "33fd8ecb9716fe076df157253c62c90d79347e25aefd844a0df7b5c318276ab9"
+      sha256 "89ab44853ea804782ee42239eddb438affc5a0df485049b060ffd592d240093e"
       url "https://github.com/up2jj/wuko/releases/download/v#{version}/wuko_#{version}_linux_amd64.tar.gz"
     end
   end
@@ -42,5 +42,5 @@ cask "wuko" do
   zsh_completion "completions/wuko.zsh"
   fish_completion "completions/wuko.fish"
 
-  # No zap stanza required
+  zap :not_required
 end
